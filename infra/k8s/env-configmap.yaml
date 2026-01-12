@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-b3a0b13c51414e5fbd056a35f46a0340
+  namespace: apps-dev
+data:
+    DECRYPTION_KEY_ID: "key_68a073dcaf9247fe823ae280c912cfb1"
+    DECRYPTION_ALGORITHM: "HS256"
+    DECRYPTION_TOKEN_KEY: "{{token.email}}"
+    DECRYPTION_VALIDATION_TABLE: "users"
+    DECRYPTION_VALIDATION_COLUMN: "email"
+    DECRYPTION_KEY: "mayson-secret-string-at-least-256-bits-long"
+    REQUEST_ID_TYPE: "uuid"
+    REQUEST_ID_HEADER_NAME: "X-Request-ID"
+    REQUEST_ID_CUSTOM_PROFILE: '{"prefix":"twitter_","suffix":"","format":"uuid"}'
